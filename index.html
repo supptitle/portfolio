@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phuritis Chuenyoo | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #fafafa;
+            color: #334155; /* slate-700 */
+        }
+        
+        /* สไตล์มินิมอล การ์ดสีขาว ขอบมน เงาบางๆ */
+        .minimal-card {
+            background-color: #ffffff;
+            border: 1px solid #f1f5f9;
+            border-radius: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .minimal-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+        }
+
+        /* ซ่อน Scrollbar ของ iframe และปรับขอบให้มนเข้ากับสไตล์มินิมอล */
+        iframe {
+            border-radius: 16px;
+            background-color: #f8fafc;
+        }
+
+        /* คลาสสำหรับการทำ Motion (Scroll Reveal) */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Custom Scrollbar ให้ดูสะอาดตา */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fafafa; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-slate-200 selection:text-slate-900 pb-20">
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-20">
+        
+        <!-- HEADER SECTION -->
+        <header class="mb-20 reveal">
+            <h1 class="text-5xl sm:text-7xl font-bold tracking-tight mb-6 text-slate-900">
+                Phuritis <br/><span class="text-slate-400 font-light">Chuenyoo</span>
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-500 font-light mb-8 leading-relaxed max-w-2xl">
+                Event Production & MICE Management <br>
+                <span class="text-base text-slate-400">School of Communication Arts, Bangkok University</span>
+            </p>
+        </header>
+
+        <!-- PROFILE & CONTACT GRID -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-24">
+            <!-- Profile -->
+            <div class="minimal-card p-10 reveal">
+                <h2 class="text-xl font-semibold mb-6 flex items-center gap-3 text-slate-900">
+                    <i data-lucide="user" class="text-slate-400 w-5 h-5"></i> Profile
+                </h2>
+                <div class="space-y-4 text-slate-600 font-light">
+                    <p><strong class="font-medium text-slate-800">ชื่อ:</strong> ภูริธิษณ์ ชื่นอยู่</p>
+                    <p><strong class="font-medium text-slate-800">อายุ:</strong> 22 ปี (เกิด 24/03/2004)</p>
+                    <p><strong class="font-medium text-slate-800">สัดส่วน:</strong> ส่วนสูง 178 ซม. | น้ำหนัก 64 กก.</p>
+                    <div class="bg-slate-50 p-5 rounded-2xl mt-6">
+                        <p class="italic text-slate-500">"พร้อมเรียนรู้และหาประสบการณ์ใหม่อยู่เสมอ อดทน พร้อมเจออุปสรรค"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact & Skills -->
+            <div class="minimal-card p-10 reveal" style="transition-delay: 100ms;">
+                <h2 class="text-xl font-semibold mb-6 flex items-center gap-3 text-slate-900">
+                    <i data-lucide="mail" class="text-slate-400 w-5 h-5"></i> Contact & Skills
+                </h2>
+                <ul class="space-y-4 text-slate-600 font-light mb-10">
+                    <li class="flex items-center gap-4"><i data-lucide="phone" class="w-5 h-5 text-slate-400"></i> +66 95 712 4982</li>
+                    <li class="flex items-center gap-4"><i data-lucide="at-sign" class="w-5 h-5 text-slate-400"></i> phuritis.chuenyoo@gmail.com</li>
+                    <li class="flex items-center gap-4"><i data-lucide="map-pin" class="w-5 h-5 text-slate-400"></i> Pathum Thani, Thailand</li>
+                </ul>
+                
+                <h3 class="text-xs font-semibold uppercase text-slate-400 mb-4 tracking-wider">Software Skills</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-4 py-1.5 bg-slate-100 text-slate-600 rounded-lg text-sm">Photoshop</span>
+                    <span class="px-4 py-1.5 bg-slate-100 text-slate-600 rounded-lg text-sm">CapCut</span>
+                    <span class="px-4 py-1.5 bg-slate-100 text-slate-600 rounded-lg text-sm">Canva</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION: INSTAGRAM REELS (PR & CONTENT) -->
+        <div class="mb-24 reveal">
+            <h2 class="text-2xl font-bold mb-3 text-slate-900">01 / Content & PR</h2>
+            <p class="text-slate-500 font-light mb-10 max-w-3xl">ผลงานในระหว่างการศึกษาในโปรเจกต์ <strong>"BU Chair Ball: ชวนกันมันส์ FUN กัน FRIENDS"</strong> รับหน้าที่ PR วางแผน ผลิตคอนเทนต์โปรโมทงาน ทั้ง Pre event, On event, Post event</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- IG Reel 1 -->
+                <div class="minimal-card overflow-hidden flex justify-center p-2">
+                    <iframe src="https://www.instagram.com/p/DI0klaeJCI4/embed" width="100%" height="520" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+                </div>
+                <!-- IG Reel 2 -->
+                <div class="minimal-card overflow-hidden flex justify-center p-2" style="transition-delay: 100ms;">
+                    <iframe src="https://www.instagram.com/p/DI3ka2BhNlf/embed" width="100%" height="520" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+                </div>
+                <!-- IG Reel 3 -->
+                <div class="minimal-card overflow-hidden flex justify-center p-2" style="transition-delay: 200ms;">
+                    <iframe src="https://www.instagram.com/p/DJWEXfcpVG7/embed" width="100%" height="520" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION: TIKTOK (CONTENT CREATOR INTERN) -->
+        <div class="mb-24 reveal">
+            <h2 class="text-2xl font-bold mb-3 text-slate-900">02 / Content Creator Intern</h2>
+            <p class="text-slate-500 font-light mb-10 max-w-3xl">ประสบการณ์การฝึกงานด้าน Content Creator รับหน้าที่ผลิตคอนเทนต์ โปรโมตสินค้าและแคมเปญต่างๆที่บริษัท LocknLock จัดขึ้น</p>
+            
+            <!-- TikTok Video Preview Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                
+                <!-- TikTok Preview 2 -->
+                <a href="https://vt.tiktok.com/ZSxH7UA8V/" target="_blank" class="relative block aspect-[9/16] rounded-2xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] transition-all duration-400 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x700/0f172a/ffffff?text=TikTok%0Ax%0ALocknLock" alt="TikTok Preview" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/80"></div>
+                    
+                    <div class="absolute inset-0 flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                        <div class="w-12 h-12 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center border border-white/50 shadow-lg">
+                            <i data-lucide="play" class="w-5 h-5 text-white ml-1 fill-white"></i>
+                        </div>
+                    </div>
+
+                    <div class="absolute top-3 left-3">
+                        <span class="bg-black/40 backdrop-blur-md text-white px-2.5 py-1 rounded-lg text-xs font-medium flex items-center gap-1.5 border border-white/10">
+                            <i data-lucide="play" class="w-3 h-3"></i> 54.8K
+                        </span>
+                    </div>
+                </a>
+
+                <!-- TikTok Preview 3 -->
+                <a href="https://vt.tiktok.com/ZSxH7AmjQ/" target="_blank" class="relative block aspect-[9/16] rounded-2xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] transition-all duration-400 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x700/0f172a/ffffff?text=TikTok%0Ax%0ALocknLock" alt="TikTok Preview" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/80"></div>
+                    
+                    <div class="absolute inset-0 flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                        <div class="w-12 h-12 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center border border-white/50 shadow-lg">
+                            <i data-lucide="play" class="w-5 h-5 text-white ml-1 fill-white"></i>
+                        </div>
+                    </div>
+
+                    <div class="absolute top-3 left-3">
+                        <span class="bg-black/40 backdrop-blur-md text-white px-2.5 py-1 rounded-lg text-xs font-medium flex items-center gap-1.5 border border-white/10">
+                            <i data-lucide="play" class="w-3 h-3"></i> 323.6K
+                        </span>
+                    </div>
+                </a>
+
+                <!-- TikTok Preview 4 (Top View) -->
+                <a href="https://vt.tiktok.com/ZSxH7LSpx/" target="_blank" class="relative block aspect-[9/16] rounded-2xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_12px_30px_rgba(0,0,0,0.15)] transition-all duration-400 transform hover:-translate-y-2 ring-2 ring-orange-400 ring-offset-2 ring-offset-[#fafafa]">
+                    <img src="https://placehold.co/400x700/c2410c/ffffff?text=TikTok%0Ax%0ALocknLock" alt="TikTok Preview" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-b from-orange-900/40 via-transparent to-black/90"></div>
+                    
+                    <div class="absolute inset-0 flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                        <div class="w-14 h-14 bg-orange-500/80 backdrop-blur-md rounded-full flex items-center justify-center border border-orange-300 shadow-lg shadow-orange-500/30">
+                            <i data-lucide="play" class="w-6 h-6 text-white ml-1 fill-white"></i>
+                        </div>
+                    </div>
+
+                    <div class="absolute top-3 left-3">
+                        <span class="bg-gradient-to-r from-orange-500 to-red-500 text-white px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 shadow-md">
+                            <i data-lucide="flame" class="w-3.5 h-3.5"></i> 646.7K
+                        </span>
+                    </div>
+                </a>
+
+                <!-- TikTok Preview 5 -->
+                <a href="https://vt.tiktok.com/ZSxH71uhT/" target="_blank" class="relative block aspect-[9/16] rounded-2xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] transition-all duration-400 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x700/0f172a/ffffff?text=TikTok%0Ax%0ALocknLock" alt="TikTok Preview" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/80"></div>
+                    
+                    <div class="absolute inset-0 flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                        <div class="w-12 h-12 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center border border-white/50 shadow-lg">
+                            <i data-lucide="play" class="w-5 h-5 text-white ml-1 fill-white"></i>
+                        </div>
+                    </div>
+
+                    <div class="absolute top-3 left-3">
+                        <span class="bg-black/40 backdrop-blur-md text-white px-2.5 py-1 rounded-lg text-xs font-medium flex items-center gap-1.5 border border-white/10">
+                            <i data-lucide="play" class="w-3 h-3"></i> 539.2K
+                        </span>
+                    </div>
+                </a>
+
+                <!-- TikTok Preview 6 -->
+                <a href="https://vt.tiktok.com/ZSxxgtAHv/" target="_blank" class="relative block aspect-[9/16] rounded-2xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] transition-all duration-400 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x700/0f172a/ffffff?text=TikTok%0Ax%0ALocknLock" alt="TikTok Preview" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/80"></div>
+                    
+                    <div class="absolute inset-0 flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                        <div class="w-12 h-12 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center border border-white/50 shadow-lg">
+                            <i data-lucide="play" class="w-5 h-5 text-white ml-1 fill-white"></i>
+                        </div>
+                    </div>
+
+                    <div class="absolute top-3 left-3">
+                        <span class="bg-black/40 backdrop-blur-md text-white px-2.5 py-1 rounded-lg text-xs font-medium flex items-center gap-1.5 border border-white/10">
+                            <i data-lucide="play" class="w-3 h-3"></i> 54.4K
+                        </span>
+                    </div>
+                </a>
+
+                <!-- TikTok Preview 7 -->
+                <a href="https://vt.tiktok.com/ZSxxgn7wE/" target="_blank" class="relative block aspect-[9/16] rounded-2xl overflow-hidden group shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] transition-all duration-400 transform hover:-translate-y-2">
+                    <img src="https://placehold.co/400x700/0f172a/ffffff?text=TikTok%0Ax%0ALocknLock" alt="TikTok Preview" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/80"></div>
+                    
+                    <div class="absolute inset-0 flex items-center justify-center opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                        <div class="w-12 h-12 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center border border-white/50 shadow-lg">
+                            <i data-lucide="play" class="w-5 h-5 text-white ml-1 fill-white"></i>
+                        </div>
+                    </div>
+
+                    <div class="absolute top-3 left-3">
+                        <span class="bg-black/40 backdrop-blur-md text-white px-2.5 py-1 rounded-lg text-xs font-medium flex items-center gap-1.5 border border-white/10">
+                            <i data-lucide="play" class="w-3 h-3"></i> 124.7K
+                        </span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- SECTION: GRAPHIC DESIGN -->
+        <div class="mb-24 reveal">
+            <div class="flex items-center gap-3 mb-4">
+                <i data-lucide="pen-tool" class="w-7 h-7 text-slate-400"></i>
+                <h2 class="text-2xl font-bold text-slate-900">03 / Graphic Design</h2>
+            </div>
+            <p class="text-slate-500 font-light mb-8 max-w-3xl">
+                ผลงานการออกแบบกราฟิกเสื้อยืด และโปสเตอร์คอนเสิร์ต
+            </p>
+            
+            <!-- Graphic Design Link Box -->
+            <a href="https://drive.google.com/drive/folders/12NxgEAJpdIhJnWI1ZOO4Sd6PhCX1pHF4?usp=drive_link" target="_blank" class="minimal-card p-6 md:p-8 flex items-center justify-between group hover:-translate-y-2 hover:shadow-xl hover:shadow-indigo-500/5 hover:border-indigo-100 transition-all duration-300 relative overflow-hidden w-full block">
+                <div class="flex items-center gap-5 md:gap-6 relative z-10">
+                    <div class="w-14 h-14 md:w-16 md:h-16 bg-slate-100 text-slate-600 rounded-2xl flex items-center justify-center shrink-0 group-hover:scale-110 group-hover:bg-indigo-600 group-hover:text-white transition-all duration-500 shadow-sm">
+                        <i data-lucide="folder-open" class="w-7 h-7 md:w-8 md:h-8"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-1 group-hover:text-indigo-600 transition-colors">ดูผลงาน Graphic Design ทั้งหมด</h3>
+                        <p class="text-slate-500 text-sm font-light">คลิกเพื่อเปิดโฟลเดอร์ใน Google Drive</p>
+                    </div>
+                </div>
+                
+                <div class="hidden sm:flex w-10 h-10 bg-slate-50 text-slate-400 border border-slate-100 rounded-full items-center justify-center group-hover:bg-indigo-50 group-hover:text-indigo-600 group-hover:border-indigo-200 transition-all duration-300 relative z-10">
+                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                </div>
+
+                <!-- Background Decoration -->
+                <div class="absolute -right-8 -bottom-8 opacity-[0.02] group-hover:opacity-[0.04] transition-opacity duration-500">
+                    <i data-lucide="pen-tool" class="w-40 h-40"></i>
+                </div>
+            </a>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="text-center pt-10 border-t border-slate-200 text-slate-400 font-light text-sm reveal">
+            <p>© 2024 Phuritis Chuenyoo. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+    <!-- Scripts for Icons and Scroll Animation -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Scroll Reveal Animation Script
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, {
+                root: null,
+                threshold: 0.1, // Trigger when 10% of element is visible
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            reveals.forEach(reveal => {
+                revealOnScroll.observe(reveal);
+            });
+            
+            // Trigger immediately for elements already in view on load
+            setTimeout(() => {
+                reveals.forEach(reveal => {
+                    const rect = reveal.getBoundingClientRect();
+                    if(rect.top < window.innerHeight) {
+                        reveal.classList.add('active');
+                    }
+                });
+            }, 100);
+        });
+    </script>
+</body>
+</html>
